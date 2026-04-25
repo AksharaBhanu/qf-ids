@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.pyo
+
+*.pkl
+*.db
+
+.ipynb_checkpoints/
+
+# Real dataset (download from Kaggle, see DATASET_INTEGRATION.md)
+dataset/
+
+# Demo video / large media
+*.mp4
+*.mov
+*.avi
+
+# Local agent / IDE state
+.claude/
+
+venv/
+.venv/
+env/
+
+.env
+.env.*
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
